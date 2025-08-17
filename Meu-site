@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Downloads Relax</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: linear-gradient(135deg, #89f7fe, #66a6ff);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      color: #fff;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    h1 {
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+      font-size: 2.5rem;
+    }
+
+    .download-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: 2px solid #fff;
+      padding: 15px 30px;
+      border-radius: 12px;
+      font-size: 1.2rem;
+      text-decoration: none;
+      color: #fff;
+      text-align: center;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .btn:hover {
+      background: rgba(255, 255, 255, 0.4);
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    }
+
+    audio {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      border-radius: 10px;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎮 Baixe o App!</h1>
+
+  <div class="download-buttons">
+    <a href="https://www.mediafire.com/file/exemplo1" class="btn" target="_blank">Download App 1</a>
+    <a href="https://www.mediafire.com/file/exemplo2" class="btn" target="_blank">Download App 2</a>
+    <a href="https://www.mediafire.com/file/exemplo3" class="btn" target="_blank">Download App 3</a>
+  </div>
+
+  <!-- Música Lo-fi calma (sem direitos autorais) -->
+  <audio controls autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    Seu navegador não suporta áudio.
+  </audio>
+
+</body>
+</html>
